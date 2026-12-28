@@ -1,7 +1,6 @@
 # Data inventory
 
-Fill one row per source on its Phase 0 day. Record access steps and size
-before downloading anything large.
+One row per data source: release, coverage, units, access route, and known gaps with fallbacks. Raw downloads are not committed; this file records how to obtain them.
 
 | Source | Day | Release / dataset code | Years / months | Units | Size | Access route | Gaps & fallback |
 |---|---|---|---|---|---|---|---|
