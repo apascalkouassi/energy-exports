@@ -1,7 +1,6 @@
 # Decisions log
 
-Write each decision in your own words, with its reason, before asking AI to
-debug or review anything. One line per decision is enough.
+Research decisions are recorded here with their reasons, as they are made and before results are known.
 
 | Date | Decision | Reason |
 |---|---|---|
